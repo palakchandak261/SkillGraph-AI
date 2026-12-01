@@ -1,0 +1,60 @@
+{
+  "generated_at": "2026-12-01T05:17:19.194379",
+  "shape": {
+    "rows": 5747,
+    "columns": 19
+  },
+  "columns": [
+    "job_id",
+    "title",
+    "company",
+    "location",
+    "experience_min",
+    "experience_max",
+    "salary_min_lpa",
+    "salary_max_lpa",
+    "industry",
+    "employment_type",
+    "skills_required",
+    "job_description",
+    "posted_date",
+    "education",
+    "remote_allowed",
+    "seniority_band",
+    "data_source",
+    "original_title",
+    "source_job_id"
+  ],
+  "validation": {
+    "data_quality_score": 96.0,
+    "real_rows": 1678,
+    "synthetic_rows": 4069,
+    "kaggle_rows": 747,
+    "duplicate_job_ids": 0,
+    "missing_pct_per_column": {
+      "job_id": 0.0,
+      "title": 0.0,
+      "company": 0.0,
+      "location": 0.0,
+      "experience_min": 0.0,
+      "experience_max": 0.0,
+      "salary_min_lpa": 0.0,
+      "salary_max_lpa": 0.0,
+      "industry": 0.0,
+      "employment_type": 0.0,
+      "skills_required": 0.0,
+      "job_description": 0.0,
+      "posted_date": 0.0,
+      "education": 0.0,
+      "remote_allowed": 0.0,
+      "seniority_band": 0.0,
+      "data_source": 0.0,
+      "original_title": 87.0,
+      "source_job_id": 87.0
+    },
+    "date_range": {
+      "min": "2023-01-01",
+      "max": "2024-12-28"
+    }
+  }
+}

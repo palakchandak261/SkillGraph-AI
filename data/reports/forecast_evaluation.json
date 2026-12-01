@@ -1,0 +1,1724 @@
+{
+  "aggregate": {
+    "aggregate_mae": 0.016004,
+    "aggregate_rmse": 0.023045,
+    "n_skills_forecasted": 343
+  },
+  "per_skill_metrics": {
+    "a/b testing": {
+      "best_model": "linear_ols",
+      "mae": 0.005951,
+      "rmse": 0.007024
+    },
+    "abap": {
+      "best_model": "linear_ols",
+      "mae": 0.006302,
+      "rmse": 0.007183
+    },
+    "accessibility": {
+      "best_model": "linear_ols",
+      "mae": 0.003272,
+      "rmse": 0.003319
+    },
+    "active directory": {
+      "best_model": "linear_ols",
+      "mae": 0.006617,
+      "rmse": 0.008673
+    },
+    "adobe xd": {
+      "best_model": "linear_ols",
+      "mae": 0.003038,
+      "rmse": 0.003864
+    },
+    "advanced analytics": {
+      "best_model": "linear_ols",
+      "mae": 0.044513,
+      "rmse": 0.058836
+    },
+    "agile": {
+      "best_model": "linear_ols",
+      "mae": 0.056404,
+      "rmse": 0.065543
+    },
+    "agile scrum": {
+      "best_model": "naive",
+      "mae": 0.035771,
+      "rmse": 0.055021
+    },
+    "airflow": {
+      "best_model": "linear_ols",
+      "mae": 0.003276,
+      "rmse": 0.003298
+    },
+    "algorithm": {
+      "best_model": "naive",
+      "mae": 0.017567,
+      "rmse": 0.031768
+    },
+    "algorithms": {
+      "best_model": "naive",
+      "mae": 0.006721,
+      "rmse": 0.009803
+    },
+    "analytical": {
+      "best_model": "naive",
+      "mae": 0.090318,
+      "rmse": 0.148131
+    },
+    "analytics": {
+      "best_model": "linear_ols",
+      "mae": 0.047128,
+      "rmse": 0.093766
+    },
+    "android": {
+      "best_model": "linear_ols",
+      "mae": 0.011477,
+      "rmse": 0.01414
+    },
+    "android sdk": {
+      "best_model": "linear_ols",
+      "mae": 0.011477,
+      "rmse": 0.01414
+    },
+    "ansible": {
+      "best_model": "naive",
+      "mae": 0.003731,
+      "rmse": 0.004057
+    },
+    "apache spark": {
+      "best_model": "linear_ols",
+      "mae": 0.002365,
+      "rmse": 0.0027
+    },
+    "apex": {
+      "best_model": "linear_ols",
+      "mae": 0.004066,
+      "rmse": 0.004688
+    },
+    "api gateway": {
+      "best_model": "linear_ols",
+      "mae": 0.005048,
+      "rmse": 0.005792
+    },
+    "api integration": {
+      "best_model": "naive",
+      "mae": 0.00488,
+      "rmse": 0.006733
+    },
+    "api testing": {
+      "best_model": "naive",
+      "mae": 0.014033,
+      "rmse": 0.016359
+    },
+    "appium": {
+      "best_model": "naive",
+      "mae": 0.003464,
+      "rmse": 0.00348
+    },
+    "argocd": {
+      "best_model": "linear_ols",
+      "mae": 0.00219,
+      "rmse": 0.00254
+    },
+    "arm": {
+      "best_model": "linear_ols",
+      "mae": 0.001813,
+      "rmse": 0.002035
+    },
+    "artificial intelligence": {
+      "best_model": "naive",
+      "mae": 0.092389,
+      "rmse": 0.149138
+    },
+    "assembly": {
+      "best_model": "naive",
+      "mae": 0.002264,
+      "rmse": 0.003712
+    },
+    "automation": {
+      "best_model": "naive",
+      "mae": 0.033282,
+      "rmse": 0.045481
+    },
+    "automation anywhere": {
+      "best_model": "linear_ols",
+      "mae": 0.008621,
+      "rmse": 0.008669
+    },
+    "aws": {
+      "best_model": "naive",
+      "mae": 0.021221,
+      "rmse": 0.02166
+    },
+    "aws glue": {
+      "best_model": "linear_ols",
+      "mae": 0.001067,
+      "rmse": 0.001382
+    },
+    "aws networking": {
+      "best_model": "linear_ols",
+      "mae": 0.009531,
+      "rmse": 0.009696
+    },
+    "aws rds": {
+      "best_model": "linear_ols",
+      "mae": 0.001597,
+      "rmse": 0.002001
+    },
+    "aws security": {
+      "best_model": "linear_ols",
+      "mae": 0.002915,
+      "rmse": 0.003501
+    },
+    "azure": {
+      "best_model": "naive",
+      "mae": 0.008275,
+      "rmse": 0.009464
+    },
+    "backup and recovery": {
+      "best_model": "naive",
+      "mae": 0.002534,
+      "rmse": 0.002677
+    },
+    "bdd": {
+      "best_model": "linear_ols",
+      "mae": 0.00419,
+      "rmse": 0.004765
+    },
+    "bgp/ospf": {
+      "best_model": "naive",
+      "mae": 0.000444,
+      "rmse": 0.000521
+    },
+    "big data": {
+      "best_model": "naive",
+      "mae": 0.009,
+      "rmse": 0.014246
+    },
+    "bigquery": {
+      "best_model": "naive",
+      "mae": 5.2e-05,
+      "rmse": 6.1e-05
+    },
+    "biometrics": {
+      "best_model": "linear_ols",
+      "mae": 0.016684,
+      "rmse": 0.021404
+    },
+    "blockchain": {
+      "best_model": "naive",
+      "mae": 0.00202,
+      "rmse": 0.002269
+    },
+    "blockchain fundamentals": {
+      "best_model": "naive",
+      "mae": 0.000687,
+      "rmse": 0.000697
+    },
+    "blue prism": {
+      "best_model": "linear_ols",
+      "mae": 0.008621,
+      "rmse": 0.008669
+    },
+    "bot framework": {
+      "best_model": "linear_ols",
+      "mae": 0.002008,
+      "rmse": 0.002423
+    },
+    "bpmn": {
+      "best_model": "linear_ols",
+      "mae": 0.007356,
+      "rmse": 0.008876
+    },
+    "business analysis": {
+      "best_model": "linear_ols",
+      "mae": 0.01607,
+      "rmse": 0.018193
+    },
+    "business analytics": {
+      "best_model": "naive",
+      "mae": 0.045049,
+      "rmse": 0.078069
+    },
+    "business processes": {
+      "best_model": "linear_ols",
+      "mae": 0.006214,
+      "rmse": 0.007019
+    },
+    "business strategy": {
+      "best_model": "linear_ols",
+      "mae": 0.028321,
+      "rmse": 0.049519
+    },
+    "c++": {
+      "best_model": "linear_ols",
+      "mae": 0.01575,
+      "rmse": 0.025677
+    },
+    "can bus": {
+      "best_model": "naive",
+      "mae": 0.001095,
+      "rmse": 0.001165
+    },
+    "cdk": {
+      "best_model": "linear_ols",
+      "mae": 0.003631,
+      "rmse": 0.003951
+    },
+    "change management": {
+      "best_model": "naive",
+      "mae": 0.022329,
+      "rmse": 0.032826
+    },
+    "chaos engineering": {
+      "best_model": "linear_ols",
+      "mae": 0.002131,
+      "rmse": 0.002243
+    },
+    "ci/cd": {
+      "best_model": "naive",
+      "mae": 0.02586,
+      "rmse": 0.029587
+    },
+    "cisco": {
+      "best_model": "linear_ols",
+      "mae": 0.006878,
+      "rmse": 0.008751
+    },
+    "clinical data": {
+      "best_model": "linear_ols",
+      "mae": 0.011822,
+      "rmse": 0.018425
+    },
+    "cloud": {
+      "best_model": "naive",
+      "mae": 0.02145,
+      "rmse": 0.029629
+    },
+    "cloud architecture": {
+      "best_model": "linear_ols",
+      "mae": 0.012367,
+      "rmse": 0.013225
+    },
+    "cloud computing": {
+      "best_model": "naive",
+      "mae": 0.056747,
+      "rmse": 0.081441
+    },
+    "code review": {
+      "best_model": "naive",
+      "mae": 0.00554,
+      "rmse": 0.007035
+    },
+    "combine": {
+      "best_model": "linear_ols",
+      "mae": 0.001072,
+      "rmse": 0.001208
+    },
+    "computer science": {
+      "best_model": "naive",
+      "mae": 0.147543,
+      "rmse": 0.228355
+    },
+    "computer vision": {
+      "best_model": "naive",
+      "mae": 0.040024,
+      "rmse": 0.058723
+    },
+    "confluence": {
+      "best_model": "linear_ols",
+      "mae": 0.007265,
+      "rmse": 0.007595
+    },
+    "consulting": {
+      "best_model": "naive",
+      "mae": 0.084842,
+      "rmse": 0.119016
+    },
+    "core data": {
+      "best_model": "naive",
+      "mae": 0.0036,
+      "rmse": 0.004067
+    },
+    "coroutines": {
+      "best_model": "linear_ols",
+      "mae": 0.006428,
+      "rmse": 0.007747
+    },
+    "cost optimization": {
+      "best_model": "naive",
+      "mae": 0.000971,
+      "rmse": 0.001108
+    },
+    "css": {
+      "best_model": "naive",
+      "mae": 0.017552,
+      "rmse": 0.019061
+    },
+    "cucumber": {
+      "best_model": "linear_ols",
+      "mae": 0.005985,
+      "rmse": 0.00758
+    },
+    "customer analytics": {
+      "best_model": "linear_ols",
+      "mae": 0.024201,
+      "rmse": 0.03548
+    },
+    "cybersecurity": {
+      "best_model": "linear_ols",
+      "mae": 0.012144,
+      "rmse": 0.013139
+    },
+    "cypress": {
+      "best_model": "linear_ols",
+      "mae": 0.013891,
+      "rmse": 0.015206
+    },
+    "dagger/hilt": {
+      "best_model": "linear_ols",
+      "mae": 0.006057,
+      "rmse": 0.007138
+    },
+    "data analysis": {
+      "best_model": "linear_ols",
+      "mae": 0.036193,
+      "rmse": 0.039993
+    },
+    "data management": {
+      "best_model": "linear_ols",
+      "mae": 0.028415,
+      "rmse": 0.047384
+    },
+    "data mining": {
+      "best_model": "linear_ols",
+      "mae": 0.022272,
+      "rmse": 0.03235
+    },
+    "data pipelines": {
+      "best_model": "linear_ols",
+      "mae": 0.002919,
+      "rmse": 0.003318
+    },
+    "data privacy": {
+      "best_model": "naive",
+      "mae": 0.021648,
+      "rmse": 0.031062
+    },
+    "data quality": {
+      "best_model": "linear_ols",
+      "mae": 0.028044,
+      "rmse": 0.052826
+    },
+    "data science": {
+      "best_model": "naive",
+      "mae": 0.124627,
+      "rmse": 0.179603
+    },
+    "data scientist": {
+      "best_model": "naive",
+      "mae": 0.335504,
+      "rmse": 0.508651
+    },
+    "data structures": {
+      "best_model": "naive",
+      "mae": 0.012787,
+      "rmse": 0.013114
+    },
+    "data visualization": {
+      "best_model": "naive",
+      "mae": 0.007861,
+      "rmse": 0.010793
+    },
+    "data warehousing": {
+      "best_model": "linear_ols",
+      "mae": 0.003661,
+      "rmse": 0.003987
+    },
+    "database": {
+      "best_model": "naive",
+      "mae": 0.003514,
+      "rmse": 0.004346
+    },
+    "database design": {
+      "best_model": "naive",
+      "mae": 0.017014,
+      "rmse": 0.029804
+    },
+    "dax": {
+      "best_model": "naive",
+      "mae": 5.1e-05,
+      "rmse": 5.2e-05
+    },
+    "decision forests": {
+      "best_model": "linear_ols",
+      "mae": 0.022278,
+      "rmse": 0.033987
+    },
+    "deep learning": {
+      "best_model": "naive",
+      "mae": 0.062081,
+      "rmse": 0.093777
+    },
+    "design": {
+      "best_model": "linear_ols",
+      "mae": 0.046632,
+      "rmse": 0.058115
+    },
+    "design systems": {
+      "best_model": "linear_ols",
+      "mae": 0.00416,
+      "rmse": 0.00444
+    },
+    "device drivers": {
+      "best_model": "linear_ols",
+      "mae": 0.002931,
+      "rmse": 0.002995
+    },
+    "devops": {
+      "best_model": "linear_ols",
+      "mae": 0.00676,
+      "rmse": 0.007179
+    },
+    "direct marketing": {
+      "best_model": "linear_ols",
+      "mae": 0.024201,
+      "rmse": 0.03548
+    },
+    "django": {
+      "best_model": "linear_ols",
+      "mae": 0.003529,
+      "rmse": 0.004395
+    },
+    "docker": {
+      "best_model": "naive",
+      "mae": 0.025846,
+      "rmse": 0.033672
+    },
+    "elasticsearch": {
+      "best_model": "naive",
+      "mae": 0.003977,
+      "rmse": 0.005275
+    },
+    "elk stack": {
+      "best_model": "linear_ols",
+      "mae": 0.006071,
+      "rmse": 0.006254
+    },
+    "embedded linux": {
+      "best_model": "naive",
+      "mae": 0.000866,
+      "rmse": 0.001117
+    },
+    "embedded systems": {
+      "best_model": "naive",
+      "mae": 0.002697,
+      "rmse": 0.004256
+    },
+    "enterprise architecture": {
+      "best_model": "linear_ols",
+      "mae": 0.001573,
+      "rmse": 0.001585
+    },
+    "ethereum": {
+      "best_model": "naive",
+      "mae": 0.00202,
+      "rmse": 0.002269
+    },
+    "etl": {
+      "best_model": "linear_ols",
+      "mae": 0.004013,
+      "rmse": 0.004486
+    },
+    "excel": {
+      "best_model": "linear_ols",
+      "mae": 0.015365,
+      "rmse": 0.016667
+    },
+    "exploratory data analysis": {
+      "best_model": "linear_ols",
+      "mae": 0.022278,
+      "rmse": 0.033987
+    },
+    "express": {
+      "best_model": "linear_ols",
+      "mae": 0.003197,
+      "rmse": 0.003489
+    },
+    "factor analysis": {
+      "best_model": "linear_ols",
+      "mae": 0.024201,
+      "rmse": 0.03548
+    },
+    "figma": {
+      "best_model": "linear_ols",
+      "mae": 0.005722,
+      "rmse": 0.007721
+    },
+    "financial services": {
+      "best_model": "linear_ols",
+      "mae": 0.05579,
+      "rmse": 0.109691
+    },
+    "finops": {
+      "best_model": "linear_ols",
+      "mae": 0.003294,
+      "rmse": 0.005169
+    },
+    "firebase": {
+      "best_model": "naive",
+      "mae": 0.007618,
+      "rmse": 0.010637
+    },
+    "firewalls": {
+      "best_model": "linear_ols",
+      "mae": 0.006419,
+      "rmse": 0.008438
+    },
+    "flexible working": {
+      "best_model": "naive",
+      "mae": 0.016411,
+      "rmse": 0.017858
+    },
+    "fpga": {
+      "best_model": "naive",
+      "mae": 0.000999,
+      "rmse": 0.00106
+    },
+    "gcp": {
+      "best_model": "naive",
+      "mae": 0.009324,
+      "rmse": 0.011434
+    },
+    "gis": {
+      "best_model": "linear_ols",
+      "mae": 0.016264,
+      "rmse": 0.02662
+    },
+    "git": {
+      "best_model": "naive",
+      "mae": 0.019888,
+      "rmse": 0.025701
+    },
+    "go": {
+      "best_model": "naive",
+      "mae": 0.003069,
+      "rmse": 0.003481
+    },
+    "go-to-market": {
+      "best_model": "linear_ols",
+      "mae": 0.004652,
+      "rmse": 0.005706
+    },
+    "google analytics": {
+      "best_model": "naive",
+      "mae": 0.024436,
+      "rmse": 0.031913
+    },
+    "grafana": {
+      "best_model": "linear_ols",
+      "mae": 0.005378,
+      "rmse": 0.00617
+    },
+    "graphql": {
+      "best_model": "naive",
+      "mae": 0.011691,
+      "rmse": 0.014773
+    },
+    "grpc": {
+      "best_model": "linear_ols",
+      "mae": 0.006142,
+      "rmse": 0.008202
+    },
+    "helm": {
+      "best_model": "linear_ols",
+      "mae": 0.005058,
+      "rmse": 0.005075
+    },
+    "high availability": {
+      "best_model": "naive",
+      "mae": 0.001403,
+      "rmse": 0.001923
+    },
+    "hive": {
+      "best_model": "naive",
+      "mae": 0.033736,
+      "rmse": 0.050461
+    },
+    "html": {
+      "best_model": "naive",
+      "mae": 0.019172,
+      "rmse": 0.020641
+    },
+    "html/css": {
+      "best_model": "linear_ols",
+      "mae": 0.003601,
+      "rmse": 0.004342
+    },
+    "hyperledger": {
+      "best_model": "naive",
+      "mae": 0.000283,
+      "rmse": 0.000386
+    },
+    "hypothesis testing": {
+      "best_model": "naive",
+      "mae": 0.017014,
+      "rmse": 0.029804
+    },
+    "iam": {
+      "best_model": "naive",
+      "mae": 0.00341,
+      "rmse": 0.003798
+    },
+    "incident response": {
+      "best_model": "linear_ols",
+      "mae": 0.009796,
+      "rmse": 0.01062
+    },
+    "informatica": {
+      "best_model": "naive",
+      "mae": 0.003278,
+      "rmse": 0.004039
+    },
+    "integration": {
+      "best_model": "linear_ols",
+      "mae": 0.003831,
+      "rmse": 0.004853
+    },
+    "ios": {
+      "best_model": "naive",
+      "mae": 0.004748,
+      "rmse": 0.005473
+    },
+    "iot": {
+      "best_model": "linear_ols",
+      "mae": 0.00253,
+      "rmse": 0.003284
+    },
+    "ipfs": {
+      "best_model": "naive",
+      "mae": 0.002748,
+      "rmse": 0.002751
+    },
+    "iso 27001": {
+      "best_model": "linear_ols",
+      "mae": 0.004293,
+      "rmse": 0.005008
+    },
+    "istio": {
+      "best_model": "linear_ols",
+      "mae": 0.003769,
+      "rmse": 0.003833
+    },
+    "it": {
+      "best_model": "naive",
+      "mae": 0.05243,
+      "rmse": 0.067036
+    },
+    "it skills": {
+      "best_model": "naive",
+      "mae": 0.035365,
+      "rmse": 0.045905
+    },
+    "java": {
+      "best_model": "linear_ols",
+      "mae": 0.048917,
+      "rmse": 0.06686
+    },
+    "javascript": {
+      "best_model": "naive",
+      "mae": 0.019172,
+      "rmse": 0.020641
+    },
+    "jenkins": {
+      "best_model": "linear_ols",
+      "mae": 0.002431,
+      "rmse": 0.002477
+    },
+    "jest": {
+      "best_model": "linear_ols",
+      "mae": 0.009437,
+      "rmse": 0.01219
+    },
+    "jetpack compose": {
+      "best_model": "naive",
+      "mae": 0.006065,
+      "rmse": 0.007182
+    },
+    "jira": {
+      "best_model": "naive",
+      "mae": 0.024312,
+      "rmse": 0.027142
+    },
+    "jmeter": {
+      "best_model": "linear_ols",
+      "mae": 0.00663,
+      "rmse": 0.007999
+    },
+    "junit": {
+      "best_model": "linear_ols",
+      "mae": 0.004423,
+      "rmse": 0.006254
+    },
+    "kafka": {
+      "best_model": "naive",
+      "mae": 0.013323,
+      "rmse": 0.018114
+    },
+    "kanban": {
+      "best_model": "naive",
+      "mae": 0.008754,
+      "rmse": 0.011844
+    },
+    "keras": {
+      "best_model": "naive",
+      "mae": 0.016592,
+      "rmse": 0.024592
+    },
+    "kotlin": {
+      "best_model": "linear_ols",
+      "mae": 0.011477,
+      "rmse": 0.01414
+    },
+    "kubernetes": {
+      "best_model": "naive",
+      "mae": 0.011901,
+      "rmse": 0.01355
+    },
+    "lead": {
+      "best_model": "naive",
+      "mae": 0.02462,
+      "rmse": 0.037361
+    },
+    "lightning web components": {
+      "best_model": "linear_ols",
+      "mae": 0.00455,
+      "rmse": 0.005199
+    },
+    "linux": {
+      "best_model": "naive",
+      "mae": 0.024088,
+      "rmse": 0.032321
+    },
+    "machine learning": {
+      "best_model": "naive",
+      "mae": 0.114269,
+      "rmse": 0.183896
+    },
+    "management": {
+      "best_model": "naive",
+      "mae": 0.149179,
+      "rmse": 0.243758
+    },
+    "management consulting": {
+      "best_model": "linear_ols",
+      "mae": 0.057667,
+      "rmse": 0.09423
+    },
+    "manager quality assurance": {
+      "best_model": "linear_ols",
+      "mae": 0.018256,
+      "rmse": 0.034283
+    },
+    "manager technology": {
+      "best_model": "naive",
+      "mae": 0.035771,
+      "rmse": 0.055021
+    },
+    "manual testing": {
+      "best_model": "naive",
+      "mae": 0.016401,
+      "rmse": 0.019559
+    },
+    "manufacturing analytics": {
+      "best_model": "linear_ols",
+      "mae": 0.028044,
+      "rmse": 0.052826
+    },
+    "market basket analysis": {
+      "best_model": "linear_ols",
+      "mae": 0.024201,
+      "rmse": 0.03548
+    },
+    "marketing cloud": {
+      "best_model": "linear_ols",
+      "mae": 0.00428,
+      "rmse": 0.005713
+    },
+    "mentoring": {
+      "best_model": "naive",
+      "mae": 0.006703,
+      "rmse": 0.007588
+    },
+    "microcontrollers": {
+      "best_model": "naive",
+      "mae": 0.002697,
+      "rmse": 0.004256
+    },
+    "microservices": {
+      "best_model": "linear_ols",
+      "mae": 0.013953,
+      "rmse": 0.016513
+    },
+    "mixpanel": {
+      "best_model": "linear_ols",
+      "mae": 0.004,
+      "rmse": 0.004409
+    },
+    "ml": {
+      "best_model": "linear_ols",
+      "mae": 0.004159,
+      "rmse": 0.005891
+    },
+    "mlflow": {
+      "best_model": "naive",
+      "mae": 0.002264,
+      "rmse": 0.003546
+    },
+    "mobile testing": {
+      "best_model": "naive",
+      "mae": 0.004344,
+      "rmse": 0.005537
+    },
+    "mongodb": {
+      "best_model": "naive",
+      "mae": 0.009108,
+      "rmse": 0.011506
+    },
+    "monitoring": {
+      "best_model": "linear_ols",
+      "mae": 0.014373,
+      "rmse": 0.016762
+    },
+    "motion design": {
+      "best_model": "linear_ols",
+      "mae": 0.006049,
+      "rmse": 0.006251
+    },
+    "mpls": {
+      "best_model": "linear_ols",
+      "mae": 0.000486,
+      "rmse": 0.000544
+    },
+    "mqtt": {
+      "best_model": "naive",
+      "mae": 0.000433,
+      "rmse": 0.000559
+    },
+    "multi-cloud": {
+      "best_model": "linear_ols",
+      "mae": 0.004137,
+      "rmse": 0.004276
+    },
+    "multivariate analysis": {
+      "best_model": "linear_ols",
+      "mae": 0.024201,
+      "rmse": 0.03548
+    },
+    "mvvm": {
+      "best_model": "linear_ols",
+      "mae": 0.009889,
+      "rmse": 0.015024
+    },
+    "mysql": {
+      "best_model": "naive",
+      "mae": 0.016261,
+      "rmse": 0.027824
+    },
+    "natural language processing": {
+      "best_model": "naive",
+      "mae": 0.037425,
+      "rmse": 0.07199
+    },
+    "network automation": {
+      "best_model": "linear_ols",
+      "mae": 0.004538,
+      "rmse": 0.005905
+    },
+    "network security": {
+      "best_model": "linear_ols",
+      "mae": 0.012495,
+      "rmse": 0.013567
+    },
+    "networking": {
+      "best_model": "linear_ols",
+      "mae": 0.007671,
+      "rmse": 0.010672
+    },
+    "next.js": {
+      "best_model": "naive",
+      "mae": 0.008628,
+      "rmse": 0.008754
+    },
+    "nft": {
+      "best_model": "linear_ols",
+      "mae": 0.000502,
+      "rmse": 0.000689
+    },
+    "nginx": {
+      "best_model": "naive",
+      "mae": 0.006895,
+      "rmse": 0.00783
+    },
+    "nlp": {
+      "best_model": "linear_ols",
+      "mae": 0.011424,
+      "rmse": 0.016174
+    },
+    "node.js": {
+      "best_model": "naive",
+      "mae": 0.016452,
+      "rmse": 0.019486
+    },
+    "nosql": {
+      "best_model": "naive",
+      "mae": 0.002572,
+      "rmse": 0.003521
+    },
+    "numpy": {
+      "best_model": "linear_ols",
+      "mae": 0.005316,
+      "rmse": 0.007854
+    },
+    "object detection": {
+      "best_model": "naive",
+      "mae": 0.017567,
+      "rmse": 0.031768
+    },
+    "objective-c": {
+      "best_model": "naive",
+      "mae": 0.004748,
+      "rmse": 0.005473
+    },
+    "okrs": {
+      "best_model": "linear_ols",
+      "mae": 0.003356,
+      "rmse": 0.004194
+    },
+    "olap": {
+      "best_model": "naive",
+      "mae": 0.04272,
+      "rmse": 0.079858
+    },
+    "oltp": {
+      "best_model": "naive",
+      "mae": 0.04272,
+      "rmse": 0.079858
+    },
+    "opencv": {
+      "best_model": "naive",
+      "mae": 0.017567,
+      "rmse": 0.031768
+    },
+    "operational excellence": {
+      "best_model": "naive",
+      "mae": 0.022329,
+      "rmse": 0.032826
+    },
+    "operations research": {
+      "best_model": "linear_ols",
+      "mae": 0.028321,
+      "rmse": 0.049519
+    },
+    "oracle": {
+      "best_model": "linear_ols",
+      "mae": 0.014221,
+      "rmse": 0.018923
+    },
+    "owasp": {
+      "best_model": "linear_ols",
+      "mae": 0.004699,
+      "rmse": 0.005702
+    },
+    "pagerduty": {
+      "best_model": "naive",
+      "mae": 0.0052,
+      "rmse": 0.006718
+    },
+    "pandas": {
+      "best_model": "linear_ols",
+      "mae": 0.005531,
+      "rmse": 0.007684
+    },
+    "pardot": {
+      "best_model": "linear_ols",
+      "mae": 0.00196,
+      "rmse": 0.002306
+    },
+    "penetration testing": {
+      "best_model": "naive",
+      "mae": 0.003,
+      "rmse": 0.003475
+    },
+    "pentaho": {
+      "best_model": "naive",
+      "mae": 0.000433,
+      "rmse": 0.000559
+    },
+    "performance testing": {
+      "best_model": "naive",
+      "mae": 0.002986,
+      "rmse": 0.003314
+    },
+    "performance tuning": {
+      "best_model": "naive",
+      "mae": 0.002714,
+      "rmse": 0.002895
+    },
+    "playwright": {
+      "best_model": "naive",
+      "mae": 0.000599,
+      "rmse": 0.000727
+    },
+    "postgresql": {
+      "best_model": "naive",
+      "mae": 0.017706,
+      "rmse": 0.023006
+    },
+    "postman": {
+      "best_model": "linear_ols",
+      "mae": 0.006091,
+      "rmse": 0.007742
+    },
+    "power automate": {
+      "best_model": "naive",
+      "mae": 0.001944,
+      "rmse": 0.001954
+    },
+    "power bi": {
+      "best_model": "linear_ols",
+      "mae": 0.016681,
+      "rmse": 0.01823
+    },
+    "predictive modeling": {
+      "best_model": "linear_ols",
+      "mae": 0.045275,
+      "rmse": 0.082971
+    },
+    "pricing": {
+      "best_model": "linear_ols",
+      "mae": 0.005527,
+      "rmse": 0.005987
+    },
+    "process automation": {
+      "best_model": "naive",
+      "mae": 0.016587,
+      "rmse": 0.026624
+    },
+    "process mapping": {
+      "best_model": "linear_ols",
+      "mae": 0.004737,
+      "rmse": 0.005608
+    },
+    "product management": {
+      "best_model": "naive",
+      "mae": 0.101865,
+      "rmse": 0.162227
+    },
+    "product quality": {
+      "best_model": "naive",
+      "mae": 0.021648,
+      "rmse": 0.031062
+    },
+    "product strategy": {
+      "best_model": "naive",
+      "mae": 0.00951,
+      "rmse": 0.011569
+    },
+    "project management": {
+      "best_model": "linear_ols",
+      "mae": 0.037022,
+      "rmse": 0.05443
+    },
+    "prometheus": {
+      "best_model": "linear_ols",
+      "mae": 0.003585,
+      "rmse": 0.004418
+    },
+    "prototyping": {
+      "best_model": "linear_ols",
+      "mae": 0.004739,
+      "rmse": 0.004984
+    },
+    "puppet": {
+      "best_model": "naive",
+      "mae": 0.010081,
+      "rmse": 0.010085
+    },
+    "pyspark": {
+      "best_model": "naive",
+      "mae": 0.008617,
+      "rmse": 0.014182
+    },
+    "python": {
+      "best_model": "naive",
+      "mae": 0.085118,
+      "rmse": 0.134525
+    },
+    "pytorch": {
+      "best_model": "naive",
+      "mae": 0.014977,
+      "rmse": 0.021907
+    },
+    "query management": {
+      "best_model": "linear_ols",
+      "mae": 0.016684,
+      "rmse": 0.021404
+    },
+    "rabbitmq": {
+      "best_model": "linear_ols",
+      "mae": 0.007961,
+      "rmse": 0.009203
+    },
+    "react": {
+      "best_model": "naive",
+      "mae": 0.033543,
+      "rmse": 0.035944
+    },
+    "react query": {
+      "best_model": "naive",
+      "mae": 0.006796,
+      "rmse": 0.008601
+    },
+    "redis": {
+      "best_model": "naive",
+      "mae": 0.006487,
+      "rmse": 0.007486
+    },
+    "redux": {
+      "best_model": "naive",
+      "mae": 0.006252,
+      "rmse": 0.007495
+    },
+    "replication": {
+      "best_model": "naive",
+      "mae": 0.001434,
+      "rmse": 0.001984
+    },
+    "requirements gathering": {
+      "best_model": "linear_ols",
+      "mae": 0.016012,
+      "rmse": 0.018417
+    },
+    "research": {
+      "best_model": "linear_ols",
+      "mae": 0.029043,
+      "rmse": 0.047211
+    },
+    "rest apis": {
+      "best_model": "linear_ols",
+      "mae": 0.037813,
+      "rmse": 0.041724
+    },
+    "retrospectives": {
+      "best_model": "linear_ols",
+      "mae": 0.007904,
+      "rmse": 0.009746
+    },
+    "risk management": {
+      "best_model": "naive",
+      "mae": 0.007011,
+      "rmse": 0.009152
+    },
+    "roadmapping": {
+      "best_model": "naive",
+      "mae": 0.00951,
+      "rmse": 0.011569
+    },
+    "robot framework": {
+      "best_model": "naive",
+      "mae": 0.006355,
+      "rmse": 0.006498
+    },
+    "room db": {
+      "best_model": "naive",
+      "mae": 0.005036,
+      "rmse": 0.00539
+    },
+    "routing": {
+      "best_model": "linear_ols",
+      "mae": 0.003451,
+      "rmse": 0.004545
+    },
+    "rtos": {
+      "best_model": "naive",
+      "mae": 0.002697,
+      "rmse": 0.004256
+    },
+    "rxjava": {
+      "best_model": "linear_ols",
+      "mae": 0.007379,
+      "rmse": 0.007794
+    },
+    "rxswift": {
+      "best_model": "naive",
+      "mae": 0.003143,
+      "rmse": 0.004036
+    },
+    "safe": {
+      "best_model": "linear_ols",
+      "mae": 0.006459,
+      "rmse": 0.010527
+    },
+    "salesforce": {
+      "best_model": "linear_ols",
+      "mae": 0.003422,
+      "rmse": 0.004235
+    },
+    "sap": {
+      "best_model": "linear_ols",
+      "mae": 0.009487,
+      "rmse": 0.013158
+    },
+    "sap btp": {
+      "best_model": "naive",
+      "mae": 0.001875,
+      "rmse": 0.002227
+    },
+    "sap fi": {
+      "best_model": "naive",
+      "mae": 0.003391,
+      "rmse": 0.00423
+    },
+    "sap fiori": {
+      "best_model": "linear_ols",
+      "mae": 0.003171,
+      "rmse": 0.004172
+    },
+    "sap hana": {
+      "best_model": "linear_ols",
+      "mae": 0.006302,
+      "rmse": 0.007183
+    },
+    "sap mm": {
+      "best_model": "linear_ols",
+      "mae": 0.003785,
+      "rmse": 0.003838
+    },
+    "sap s/4hana": {
+      "best_model": "linear_ols",
+      "mae": 0.00311,
+      "rmse": 0.003234
+    },
+    "sap sd": {
+      "best_model": "naive",
+      "mae": 0.000391,
+      "rmse": 0.000504
+    },
+    "sas": {
+      "best_model": "linear_ols",
+      "mae": 0.004237,
+      "rmse": 0.00691
+    },
+    "sas di studio": {
+      "best_model": "linear_ols",
+      "mae": 0.004237,
+      "rmse": 0.00691
+    },
+    "sas eg": {
+      "best_model": "linear_ols",
+      "mae": 0.004237,
+      "rmse": 0.00691
+    },
+    "sas macros": {
+      "best_model": "linear_ols",
+      "mae": 0.004237,
+      "rmse": 0.00691
+    },
+    "sas sql": {
+      "best_model": "linear_ols",
+      "mae": 0.004237,
+      "rmse": 0.00691
+    },
+    "science": {
+      "best_model": "naive",
+      "mae": 0.147543,
+      "rmse": 0.228355
+    },
+    "scikit-learn": {
+      "best_model": "linear_ols",
+      "mae": 0.004573,
+      "rmse": 0.005907
+    },
+    "scrum": {
+      "best_model": "naive",
+      "mae": 0.087152,
+      "rmse": 0.128317
+    },
+    "sd-wan": {
+      "best_model": "linear_ols",
+      "mae": 0.002766,
+      "rmse": 0.004007
+    },
+    "sdk": {
+      "best_model": "linear_ols",
+      "mae": 0.016264,
+      "rmse": 0.02662
+    },
+    "sds": {
+      "best_model": "linear_ols",
+      "mae": 0.044513,
+      "rmse": 0.058836
+    },
+    "security": {
+      "best_model": "linear_ols",
+      "mae": 0.005638,
+      "rmse": 0.006453
+    },
+    "selenium": {
+      "best_model": "naive",
+      "mae": 0.015605,
+      "rmse": 0.018711
+    },
+    "sentiment analysis": {
+      "best_model": "linear_ols",
+      "mae": 0.022278,
+      "rmse": 0.033987
+    },
+    "seo": {
+      "best_model": "naive",
+      "mae": 0.021648,
+      "rmse": 0.031062
+    },
+    "serverless": {
+      "best_model": "linear_ols",
+      "mae": 0.005503,
+      "rmse": 0.008459
+    },
+    "service cloud": {
+      "best_model": "naive",
+      "mae": 0.001253,
+      "rmse": 0.001429
+    },
+    "service mesh": {
+      "best_model": "linear_ols",
+      "mae": 0.008308,
+      "rmse": 0.010518
+    },
+    "shell scripting": {
+      "best_model": "naive",
+      "mae": 0.018964,
+      "rmse": 0.023937
+    },
+    "siem": {
+      "best_model": "linear_ols",
+      "mae": 0.012495,
+      "rmse": 0.013567
+    },
+    "site reliability": {
+      "best_model": "naive",
+      "mae": 0.009645,
+      "rmse": 0.011966
+    },
+    "sketch": {
+      "best_model": "linear_ols",
+      "mae": 0.002744,
+      "rmse": 0.003083
+    },
+    "slo/sla": {
+      "best_model": "linear_ols",
+      "mae": 0.003937,
+      "rmse": 0.005975
+    },
+    "smart contracts": {
+      "best_model": "naive",
+      "mae": 0.00202,
+      "rmse": 0.002269
+    },
+    "snowflake": {
+      "best_model": "linear_ols",
+      "mae": 0.002344,
+      "rmse": 0.002536
+    },
+    "soa": {
+      "best_model": "linear_ols",
+      "mae": 0.004333,
+      "rmse": 0.004759
+    },
+    "soc": {
+      "best_model": "linear_ols",
+      "mae": 0.002032,
+      "rmse": 0.002486
+    },
+    "solidity": {
+      "best_model": "naive",
+      "mae": 0.00202,
+      "rmse": 0.002269
+    },
+    "solution design": {
+      "best_model": "naive",
+      "mae": 0.035771,
+      "rmse": 0.055021
+    },
+    "soql": {
+      "best_model": "linear_ols",
+      "mae": 0.00455,
+      "rmse": 0.005199
+    },
+    "spark": {
+      "best_model": "naive",
+      "mae": 0.001012,
+      "rmse": 0.001182
+    },
+    "spring boot": {
+      "best_model": "linear_ols",
+      "mae": 0.005136,
+      "rmse": 0.007252
+    },
+    "sprint planning": {
+      "best_model": "linear_ols",
+      "mae": 0.005124,
+      "rmse": 0.007403
+    },
+    "sql": {
+      "best_model": "naive",
+      "mae": 0.137553,
+      "rmse": 0.182326
+    },
+    "sql server": {
+      "best_model": "naive",
+      "mae": 0.003514,
+      "rmse": 0.004346
+    },
+    "ssis": {
+      "best_model": "naive",
+      "mae": 0.002443,
+      "rmse": 0.002542
+    },
+    "stakeholder management": {
+      "best_model": "linear_ols",
+      "mae": 0.011667,
+      "rmse": 0.014696
+    },
+    "statistics": {
+      "best_model": "linear_ols",
+      "mae": 0.00508,
+      "rmse": 0.006689
+    },
+    "storybook": {
+      "best_model": "linear_ols",
+      "mae": 0.003794,
+      "rmse": 0.005171
+    },
+    "subject matter expertise": {
+      "best_model": "naive",
+      "mae": 0.035771,
+      "rmse": 0.055021
+    },
+    "swift": {
+      "best_model": "naive",
+      "mae": 0.004748,
+      "rmse": 0.005473
+    },
+    "swiftui": {
+      "best_model": "naive",
+      "mae": 0.00069,
+      "rmse": 0.000697
+    },
+    "switching": {
+      "best_model": "linear_ols",
+      "mae": 0.003451,
+      "rmse": 0.004545
+    },
+    "swot analysis": {
+      "best_model": "linear_ols",
+      "mae": 0.006201,
+      "rmse": 0.007114
+    },
+    "system design": {
+      "best_model": "linear_ols",
+      "mae": 0.00951,
+      "rmse": 0.010807
+    },
+    "tableau": {
+      "best_model": "linear_ols",
+      "mae": 0.00608,
+      "rmse": 0.008457
+    },
+    "tailwind css": {
+      "best_model": "naive",
+      "mae": 0.011309,
+      "rmse": 0.012281
+    },
+    "talend": {
+      "best_model": "linear_ols",
+      "mae": 0.000997,
+      "rmse": 0.001285
+    },
+    "tcp/ip": {
+      "best_model": "linear_ols",
+      "mae": 0.003451,
+      "rmse": 0.004545
+    },
+    "team coaching": {
+      "best_model": "naive",
+      "mae": 0.008792,
+      "rmse": 0.009848
+    },
+    "tensorflow": {
+      "best_model": "naive",
+      "mae": 0.028072,
+      "rmse": 0.052478
+    },
+    "terraform": {
+      "best_model": "naive",
+      "mae": 0.013073,
+      "rmse": 0.014825
+    },
+    "testing": {
+      "best_model": "linear_ols",
+      "mae": 0.018866,
+      "rmse": 0.032293
+    },
+    "testng": {
+      "best_model": "linear_ols",
+      "mae": 0.004826,
+      "rmse": 0.006778
+    },
+    "text analytics": {
+      "best_model": "naive",
+      "mae": 0.017014,
+      "rmse": 0.029804
+    },
+    "threat intelligence": {
+      "best_model": "naive",
+      "mae": 0.003432,
+      "rmse": 0.003507
+    },
+    "tibco": {
+      "best_model": "linear_ols",
+      "mae": 0.016264,
+      "rmse": 0.02662
+    },
+    "time series": {
+      "best_model": "linear_ols",
+      "mae": 0.024201,
+      "rmse": 0.03548
+    },
+    "time series analysis": {
+      "best_model": "naive",
+      "mae": 0.009,
+      "rmse": 0.014246
+    },
+    "typescript": {
+      "best_model": "naive",
+      "mae": 0.026234,
+      "rmse": 0.026496
+    },
+    "uikit": {
+      "best_model": "naive",
+      "mae": 0.004748,
+      "rmse": 0.005473
+    },
+    "uipath": {
+      "best_model": "linear_ols",
+      "mae": 0.008621,
+      "rmse": 0.008669
+    },
+    "unit testing": {
+      "best_model": "linear_ols",
+      "mae": 0.004592,
+      "rmse": 0.006807
+    },
+    "usability testing": {
+      "best_model": "linear_ols",
+      "mae": 0.004561,
+      "rmse": 0.005238
+    },
+    "user research": {
+      "best_model": "linear_ols",
+      "mae": 0.008144,
+      "rmse": 0.011276
+    },
+    "ux": {
+      "best_model": "linear_ols",
+      "mae": 0.004487,
+      "rmse": 0.004744
+    },
+    "vault": {
+      "best_model": "linear_ols",
+      "mae": 0.002631,
+      "rmse": 0.003042
+    },
+    "vba": {
+      "best_model": "linear_ols",
+      "mae": 0.028877,
+      "rmse": 0.049576
+    },
+    "virtualization": {
+      "best_model": "naive",
+      "mae": 0.002815,
+      "rmse": 0.003164
+    },
+    "visio": {
+      "best_model": "linear_ols",
+      "mae": 0.004248,
+      "rmse": 0.005127
+    },
+    "visualforce": {
+      "best_model": "naive",
+      "mae": 0.003081,
+      "rmse": 0.003109
+    },
+    "vmware": {
+      "best_model": "naive",
+      "mae": 0.000475,
+      "rmse": 0.000563
+    },
+    "vpn": {
+      "best_model": "linear_ols",
+      "mae": 0.001786,
+      "rmse": 0.0024
+    },
+    "vue.js": {
+      "best_model": "naive",
+      "mae": 0.007449,
+      "rmse": 0.008711
+    },
+    "vulnerability assessment": {
+      "best_model": "linear_ols",
+      "mae": 0.012495,
+      "rmse": 0.013567
+    },
+    "web3.js": {
+      "best_model": "naive",
+      "mae": 0.00202,
+      "rmse": 0.002269
+    },
+    "webpack": {
+      "best_model": "linear_ols",
+      "mae": 0.008433,
+      "rmse": 0.009577
+    },
+    "windows server": {
+      "best_model": "naive",
+      "mae": 0.006388,
+      "rmse": 0.008126
+    },
+    "wireframing": {
+      "best_model": "linear_ols",
+      "mae": 0.004487,
+      "rmse": 0.004744
+    },
+    "wireshark": {
+      "best_model": "naive",
+      "mae": 0.000783,
+      "rmse": 0.000861
+    },
+    "xcode": {
+      "best_model": "naive",
+      "mae": 0.004748,
+      "rmse": 0.005473
+    },
+    "zeplin": {
+      "best_model": "linear_ols",
+      "mae": 0.00395,
+      "rmse": 0.00531
+    },
+    "zero trust": {
+      "best_model": "linear_ols",
+      "mae": 0.005498,
+      "rmse": 0.0057
+    }
+  }
+}

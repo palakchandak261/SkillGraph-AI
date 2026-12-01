@@ -1,0 +1,10 @@
+{
+  "method": "spaCy EntityRuler + ESCO v1.2.1 altLabels + skills_required",
+  "esco_version": "v1.2.1",
+  "patterns_count": 205542,
+  "ref_skills": 359,
+  "precision": 0.9917,
+  "recall": 1.0,
+  "description_only_recall": 0.1253,
+  "f1": 0.9958
+}

@@ -1,0 +1,102 @@
+{
+  "method": "LDA on skill+title corpus (not template descriptions)",
+  "corpus": "title \u00d7 3 + skills_required",
+  "perplexity_by_n": {
+    "5": 145.41,
+    "7": 107.08,
+    "9": 87.68,
+    "11": 74.52,
+    "13": 68.59,
+    "15": 62.13
+  },
+  "best_n_topics": 7,
+  "lda_silhouette_score": 0.9181,
+  "kmeans_silhouette_score": 0.2655,
+  "old_kmeans8_description_silhouette": 0.1149,
+  "topic_words": {
+    "0": [
+      "data",
+      "scientist",
+      "data scientist",
+      "engineer",
+      "software",
+      "software engineer",
+      "scientist data",
+      "engineer software"
+    ],
+    "1": [
+      "developer",
+      "stack",
+      "stack developer",
+      "frontend",
+      "frontend developer",
+      "developer stack",
+      "react",
+      "developer react"
+    ],
+    "2": [
+      "product",
+      "manager",
+      "product manager",
+      "manager product",
+      "agile",
+      "scrum",
+      "ios developer",
+      "ios"
+    ],
+    "3": [
+      "business",
+      "analyst",
+      "business analyst",
+      "android",
+      "analyst business",
+      "developer",
+      "android developer",
+      "analysis"
+    ],
+    "4": [
+      "developer",
+      "backend developer",
+      "backend",
+      "developer backend",
+      "sql",
+      "sap",
+      "python",
+      "apis"
+    ],
+    "5": [
+      "data",
+      "architect",
+      "scientist",
+      "data scientist",
+      "cloud",
+      "cloud architect",
+      "scientist data",
+      "solution"
+    ],
+    "6": [
+      "engineer",
+      "devops",
+      "devops engineer",
+      "qa",
+      "qa engineer",
+      "testing",
+      "cd",
+      "ci"
+    ]
+  },
+  "cluster_sizes": {
+    "0": 1702,
+    "1": 778,
+    "2": 404,
+    "3": 405,
+    "4": 610,
+    "5": 445,
+    "6": 656
+  },
+  "comparison": {
+    "old_method": "KMeans k=8 on TF-IDF of template descriptions \u2192 silhouette=0.1149",
+    "new_method": "LDA n=7 on skill+title corpus \u2192 silhouette=0.9181",
+    "note": "Skill corpus gives semantically meaningful clusters aligned with job families"
+  }
+}
